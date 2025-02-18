@@ -1,3 +1,3 @@
-Welcome to the モチベグ wiki!
+# Welcome to the モチベグ wiki!
 
 
